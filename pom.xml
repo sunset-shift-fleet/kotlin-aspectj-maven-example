@@ -13,9 +13,9 @@
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <!--Code style-->
         <kotlin.code.style>official</kotlin.code.style>
-        <aspectj.version>1.9.1</aspectj.version>
+        <aspectj.version>1.9.8</aspectj.version>
         <aspectj.plugin.version>1.11</aspectj.plugin.version>
-        <kotlin.version>1.3.40</kotlin.version>
+        <kotlin.version>1.6.0</kotlin.version>
     </properties>
 
     <repositories>
@@ -88,13 +88,13 @@
                     </execution>
                 </executions>
                 <configuration>
-                    <jvmTarget>1.8</jvmTarget>
+                    <jvmTarget>17</jvmTarget>
                 </configuration>
             </plugin>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
-                <version>3.8.1</version>
+                <version>3.16.0</version>
                 <executions>
                     <!-- Replacing default-compile as it is treated specially by maven -->
                     <execution>
@@ -118,8 +118,7 @@
                     </execution>
                 </executions>
                 <configuration>
-                    <source>1.8</source>
-                    <target>1.8</target>
+                    <release>17</release>
                 </configuration>
             </plugin>
             <plugin>
@@ -132,8 +131,8 @@
                 <artifactId>jcabi-maven-plugin</artifactId>
                 <version>0.14.1</version>
                 <configuration>
-                    <source>1.8</source>
-                    <target>1.8</target>
+                    <source>17</source>
+                    <target>17</target>
                 </configuration>
                 <executions>
                     <execution>
